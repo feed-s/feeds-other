@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://bestcherish.com</id>
     <title>灰常记忆</title>
-    <updated>2026-12-07T14:12:16.740Z</updated>
+    <updated>2026-12-08T14:53:55.274Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://bestcherish.com/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[新买的机器]]></title>
+        <id>https://bestcherish.com/9656.html</id>
+        <link href="https://bestcherish.com/9656.html"/>
+        <updated>2026-12-08T14:53:52.000Z</updated>
+        <content type="html"><![CDATA[<a href="https://bestcherish.com/9656.html" rel="bookmark">新买的机器</a>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[何以为父]]></title>
         <id>https://bestcherish.com/9655.html</id>
@@ -67,12 +74,5 @@
         <link href="https://bestcherish.com/9645.html"/>
         <updated>2026-10-23T08:51:16.395Z</updated>
         <content type="html"><![CDATA[<a href="https://bestcherish.com/9645.html" rel="bookmark">更新Linux</a>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[正月初六]]></title>
-        <id>https://bestcherish.com/9643.html</id>
-        <link href="https://bestcherish.com/9643.html"/>
-        <updated>2026-10-23T08:51:16.396Z</updated>
-        <content type="html"><![CDATA[<a href="https://bestcherish.com/9643.html" rel="bookmark">正月初六</a>]]></content>
     </entry>
 </feed>
